@@ -1,6 +1,6 @@
 # Awesome-Mental-Health-Practice-Management
 
-## Top Mental Health Practice Management Platforms Ecosystem
+### Top Mental Health Practice Management Platforms Ecosystem
 **Curated List of SaaS Products & Open-Source GitHub Projects**
 *Focused on Therapy EHR, Scheduling, Clinical Notes, Billing, Telehealth, Client Portals & Practice Operations*
 **Last updated: August 2026**
