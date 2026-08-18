@@ -20,26 +20,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [Disclaimer](#disclaimer)
 
 ## SaaS/Hosted Platforms
-- **[SimplePractice](https://www.simplepractice.com/)**  
-  Leading all-in-one therapy practice management platform for solo and small group practices. Covers scheduling, paperless intakes, clinical notes, telehealth, client portal, insurance claims, payments, and polished mobile apps.
-- **[TherapyNotes](https://www.therapynotes.com/)**  
-  Strong documentation- and billing-focused EHR built for behavioral health. Features therapy-specific note templates, integrated claims/ERA posting, scheduling, and telehealth — popular for insurance-heavy practices.
-- **[TheraNest](https://www.theranest.com/)** (now under Ensora Mental Health)  
-  Group-practice oriented platform with scheduling, notes, billing, client portal, reporting, and optional Wiley Treatment Planner integration.
-- **[Valant](https://www.valant.io/)**  
-  Specialty behavioral health EHR designed for group practices and psychiatry. Emphasizes measurement-based care, outcomes tracking, e-prescribing, and robust clinical documentation.
-- **[ICANotes](https://www.icanotes.com/)**  
-  Clinical documentation-focused behavioral health EHR known for point-and-click narrative notes, progress templates, and support for IOP/PHP, residential, and SUD settings.
-- **[Jane App](https://jane.app/)**  
-  Modern, scheduling-forward practice management platform popular with multi-practitioner clinics. Strong online booking, charting, payments, telehealth, and multi-discipline support.
-- **[Sessions Health](https://www.sessionshealth.com/)**  
-  Value-oriented EHR for solo therapists with unlimited clients on paid plans, notes, scheduling, billing, and client portal features.
-- **[Carepatron](https://www.carepatron.com/)**  
-  Flexible all-in-one platform with a free tier, telehealth, AI scribe options, client portal, and practice management tools suitable for cash-pay and lighter paperwork workflows.
-- **[Power Diary](https://www.powerdiary.com/)**  
-  Practice management software with scheduling, notes, billing, client communications, and telehealth features used by therapy and allied health practices.
-- **[ClinicSource](https://www.clinicsource.com/)**  
-  Therapy practice management and EHR solution focused on documentation, scheduling, billing, and multi-location support for outpatient and related settings.
+
+Sorted by company size (revenue/valuation) descending.
+
+| Product | Description | Pricing (Starting Tier) | Free Tier / Free Trial | Company Size (Revenue / Valuation) |
+|---------|-------------|------------------------|----------------------|------------------------------------|
+| **[Jane App](https://jane.app/)** | Modern, scheduling-forward practice management platform popular with multi-practitioner clinics. Strong online booking, charting, payments, telehealth, and multi-discipline support. | Balance **$54/mo** (1 practitioner, 20 appointments/mo); Practice **$79/mo**; Thrive **$99/mo** (prices in USD; per practitioner) | **30-day free trial** — full access to all features, no credit card required | **$1.8B valuation** (May 2025); ~$100M ARR; ~650 employees |
+| **[TheraNest](https://www.theranest.com/)** (Ensora Mental Health) | Group-practice oriented platform with scheduling, notes, billing, client portal, reporting, and optional Wiley Treatment Planner integration. | Essentials **$29/therapist/mo**; Advanced **$59/therapist/mo**; Premier **$89/therapist/mo** (unlimited clients on all plans) | **21-day free trial** — full Premier plan access, no credit card required | **$1.25B acquisition** by KKR (2021); ~$125M revenue; 200–500 employees |
+| **[Valant](https://www.valant.io/)** | Specialty behavioral health EHR designed for group practices and psychiatry. Emphasizes measurement-based care, outcomes tracking, e-prescribing, and robust clinical documentation. | Custom quotes — estimated **~$100–$300/mo per provider** (sales-based pricing; implementation fee ~$2,000 one-time) | **30-day free trial** available; new PMHNP practices get **3 months free** on monthly plan (promo through Aug 31) | **~$50–100M est. revenue**; raised $28.9M funding; 51–200 employees |
+| **[ICANotes](https://www.icanotes.com/)** | Clinical documentation-focused behavioral health EHR known for point-and-click narrative notes, progress templates, and support for IOP/PHP, residential, and SUD settings. | Notes Only **$55/mo**; Non-Prescribing **$75/mo**; Prescribing **$213/mo** (full-time clinician; part-time from $35/mo) | **30-day free trial** — full feature access, no credit card required | **~$47M est. annual revenue**; 159 employees |
+| **[SimplePractice](https://www.simplepractice.com/)** | Leading all-in-one therapy practice management platform for solo and small group practices. Covers scheduling, paperless intakes, clinical notes, telehealth, client portal, insurance claims, payments, and polished mobile apps. | Starter **$49/mo**; Essential **$79/mo**; Plus **$99/mo** (solo clinician; group plans from $69–$74/mo per clinician) | **30-day free trial** — all Plus Plan features included, no credit card required | **~$37M est. ARR** (2024); ~$123M valuation; 250K+ practitioners |
+| **[TherapyNotes](https://www.therapynotes.com/)** | Strong documentation- and billing-focused EHR built for behavioral health. Features therapy-specific note templates, integrated claims/ERA posting, scheduling, and telehealth — popular for insurance-heavy practices. | Solo **$69/mo** (1 user); Group **$79/mo** first clinician + **$50/mo** per additional clinician | **30-day free trial** — full feature access, no credit card required | **~$21M est. annual revenue**; 200–500 employees |
+| **[Power Diary](https://www.powerdiary.com/)** (now Zanda) | Practice management software with scheduling, notes, billing, client communications, and telehealth features used by therapy and allied health practices. | From **$9.50/mo** (Just Me); **$19/mo** (1 practitioner, unlimited appointments); Power Plan **$24.50/mo** (group practice) | **14-day free trial** — unlimited practitioners during trial, no credit card required | **~$6.5M est. ARR** (2025); bootstrapped |
+| **[Carepatron](https://www.carepatron.com/)** | Flexible all-in-one platform with a free tier, telehealth, AI scribe options, client portal, and practice management tools suitable for cash-pay and lighter paperwork workflows. | Free **$0**; Essential **$29/mo**; Plus **$39/mo**; Advanced **$49/mo** (per clinician) | **Free forever plan** — unlimited clients, scheduling, basic telehealth, client portal, 1GB storage, 1,000 AI credits/mo, 100 emails/user/mo (no SMS) | **~$4–9M est. ARR**; bootstrapped; ~39–51 employees |
+| **[ClinicSource](https://www.clinicsource.com/)** | Therapy practice management and EHR solution focused on documentation, scheduling, billing, and multi-location support for outpatient and related settings. | First user **$79.95/mo**; additional full-time users **$41.70/mo**; part-time/non-provider **$14.95/mo** | **30-day free trial** — full feature access | **~$3M est. annual revenue**; ~6 employees |
+| **[Sessions Health](https://www.sessionshealth.com/)** | Value-oriented EHR for solo therapists with unlimited clients on paid plans, notes, scheduling, billing, and client portal features. | Professional **$39/mo** (1 practitioner, unlimited clients); **$29/mo** per additional practitioner; telehealth add-on **$10/mo** | **Free forever plan** — up to 3 active clients, 1 practitioner, all core EHR features included | **~$770K est. ARR**; bootstrapped; ~26 employees |
 
 ## Open-Source GitHub Projects
 - **[OpenEMR](https://github.com/openemr/openemr)**  
