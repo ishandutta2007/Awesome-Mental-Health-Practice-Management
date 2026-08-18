@@ -44,7 +44,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 📊 Sorted by GitHub stars (descending).
 
-| 🏆 Stars | 📦 Repository | 📝 Description |
+| 🏆 Github_Stars | 📦 Repository | 📝 Description |
 |----------|---------------|----------------|
 | [![Stars](https://img.shields.io/github/stars/openemr/openemr?style=social&color=white)](https://github.com/openemr/openemr/stargazers) | **[OpenEMR](https://github.com/openemr/openemr)** 🏆 | 🌟 The most popular open-source electronic health records and medical practice management solution (GPL). Fully integrated EHR, scheduling, electronic billing, clinical documentation, multi-language support, and ONC-certified capabilities. Widely used and highly customizable for mental health and general practices. |
 | [![Stars](https://img.shields.io/github/stars/openmrs/openmrs-core?style=social&color=white)](https://github.com/openmrs/openmrs-core/stargazers) | **[OpenMRS](https://github.com/openmrs/openmrs-core)** 🔬 | 👥 Community-driven open-source enterprise electronic medical record platform. Modular, extensible, and designed for clinical documentation and health systems (especially strong in global/low-resource and specialized care settings). Can be adapted for behavioral health workflows. |
