@@ -91,7 +91,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 ## ⭐ Star History
 
-[![Star History Chart](https://star-history.com/svg?repos=ishandutta2007/Awesome-Mental-Health-Practice-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Mental-Health-Practice-Management&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Mental-Health-Practice-Management&type=Date)](https://star-history.dera.page/#ishandutta2007/Awesome-Mental-Health-Practice-Management&Date)
 
 ---
 
