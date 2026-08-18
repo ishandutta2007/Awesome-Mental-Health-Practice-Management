@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e94560;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:0.3" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#533483;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#e94560;stop-opacity:0.2" />
+    </linearGradient>
+    <linearGradient id="waveGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0f3460;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#533483;stop-opacity:0.2" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#e94560;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e94560;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#533483;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGrad)"/>
+
+  <!-- Animated dots pattern -->
+  <g opacity="0.1">
+    <circle cx="100" cy="50" r="2" fill="#e94560">
+      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="80" r="1.5" fill="#533483">
+      <animate attributeName="opacity" values="0.1;0.6;0.1" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="350" cy="40" r="2" fill="#e94560">
+      <animate attributeName="opacity" values="0.1;0.4;0.1" dur="4s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle cx="500" cy="70" r="1.5" fill="#533483">
+      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="3.5s" repeatCount="indefinite" begin="0.3s"/>
+    </circle>
+    <circle cx="700" cy="45" r="2" fill="#e94560">
+      <animate attributeName="opacity" values="0.1;0.6;0.1" dur="2.8s" repeatCount="indefinite" begin="0.7s"/>
+    </circle>
+    <circle cx="900" cy="65" r="1.5" fill="#533483">
+      <animate attributeName="opacity" values="0.1;0.4;0.1" dur="3.2s" repeatCount="indefinite" begin="1.2s"/>
+    </circle>
+    <circle cx="1050" cy="35" r="2" fill="#e94560">
+      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="3.8s" repeatCount="indefinite" begin="0.9s"/>
+    </circle>
+    <circle cx="1150" cy="75" r="1.5" fill="#533483">
+      <animate attributeName="opacity" values="0.1;0.6;0.1" dur="2.6s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+  </g>
+
+  <!-- Animated wave 1 -->
+  <path fill="url(#waveGrad1)" opacity="0.6">
+    <animate attributeName="d" 
+      values="M0,200 C200,180 400,220 600,190 C800,160 1000,210 1200,180 L1200,300 L0,300 Z;
+              M0,210 C200,190 400,170 600,200 C800,220 1000,170 1200,190 L1200,300 L0,300 Z;
+              M0,200 C200,180 400,220 600,190 C800,160 1000,210 1200,180 L1200,300 L0,300 Z"
+      dur="8s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Animated wave 2 -->
+  <path fill="url(#waveGrad2)" opacity="0.5">
+    <animate attributeName="d" 
+      values="M0,220 C150,200 350,240 550,210 C750,180 950,230 1200,200 L1200,300 L0,300 Z;
+              M0,210 C150,230 350,190 550,220 C750,240 950,190 1200,220 L1200,300 L0,300 Z;
+              M0,220 C150,200 350,240 550,210 C750,180 950,230 1200,200 L1200,300 L0,300 Z"
+      dur="6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Animated wave 3 -->
+  <path fill="url(#waveGrad3)" opacity="0.4">
+    <animate attributeName="d" 
+      values="M0,240 C300,220 500,260 700,230 C900,200 1100,250 1200,230 L1200,300 L0,300 Z;
+              M0,230 C300,250 500,210 700,240 C900,260 1100,210 1200,240 L1200,300 L0,300 Z;
+              M0,240 C300,220 500,260 700,230 C900,200 1100,250 1200,230 L1200,300 L0,300 Z"
+      dur="7s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Brain with heart icon -->
+  <g transform="translate(100, 100)" filter="url(#glow)">
+    <!-- Brain outline -->
+    <path d="M30,50 C30,25 55,10 70,10 C85,10 110,25 110,50 C120,35 140,35 150,50 C160,35 180,40 185,55 C195,45 210,50 215,65 C225,60 235,70 230,85 C240,80 245,95 235,105 C240,115 235,130 220,135 C225,145 215,155 200,150 C205,160 195,170 180,165 C175,175 160,178 150,170 C140,180 120,180 110,170 C100,178 80,175 75,165 C60,172 45,165 40,155 C25,150 20,135 30,125 C20,115 25,100 40,95 C35,85 40,70 55,65 C50,55 60,40 75,38" 
+          fill="none" stroke="url(#iconGrad)" stroke-width="3" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" from="0" to="100" dur="3s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Heart in center -->
+    <path d="M120,80 C120,70 110,60 100,60 C90,60 80,70 80,80 C80,100 120,120 120,120 C120,120 160,100 160,80 C160,70 150,60 140,60 C130,60 120,70 120,80 Z" 
+          fill="url(#iconGrad)" opacity="0.9">
+      <animate attributeName="transform" type="scale" values="1;1.1;1" dur="1.5s" repeatCount="indefinite" additive="sum"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-2;0,0" dur="1.5s" repeatCount="indefinite" additive="sum"/>
+    </path>
+  </g>
+
+  <!-- Title text -->
+  <text x="350" y="100" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="url(#textGrad)" filter="url(#shadow)">
+    Awesome Mental Health
+    <animate attributeName="opacity" values="0.9;1;0.9" dur="4s" repeatCount="indefinite"/>
+  </text>
+  <text x="350" y="145" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#ffffff" filter="url(#shadow)">
+    Practice Management
+    <animate attributeName="opacity" values="1;0.9;1" dur="4s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="350" y="185" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#a0a0a0">
+    🏥 SaaS Platforms  •  💻 Open-Source Projects  •  🧠 Therapy EHR  •  📋 Clinical Notes
+  </text>
+  <text x="350" y="210" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#808080">
+    Scheduling • Billing • Telehealth • Client Portals • Practice Operations
+  </text>
+
+  <!-- Pulsing status indicator -->
+  <circle cx="1140" cy="30" r="8" fill="#e94560" opacity="0.8">
+    <animate attributeName="r" values="6;10;6" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1140" cy="30" r="4" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Last updated badge -->
+  <rect x="1020" y="15" width="100" height="25" rx="12" fill="none" stroke="#e94560" stroke-width="1.5" opacity="0.7">
+    <animate attributeName="opacity" values="0.5;0.8;0.5" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1045" y="32" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e94560" opacity="0.9">
+    Aug 2026
+  </text>
+
+  <!-- Floating particles -->
+  <circle cx="850" cy="250" r="3" fill="#533483" opacity="0.3">
+    <animate attributeName="cy" values="250;230;250" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.5;0.2" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="950" cy="260" r="2" fill="#e94560" opacity="0.3">
+    <animate attributeName="cy" values="260;240;260" dur="3.5s" repeatCount="indefinite" begin="0.5s"/>
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3.5s" repeatCount="indefinite" begin="0.5s"/>
+  </circle>
+  <circle cx="1080" cy="245" r="2.5" fill="#533483" opacity="0.3">
+    <animate attributeName="cy" values="245;225;245" dur="4.5s" repeatCount="indefinite" begin="1s"/>
+    <animate attributeName="opacity" values="0.2;0.4;0.2" dur="4.5s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+</svg>
